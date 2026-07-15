@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:automation_testing_safari_1"
+      name = "automation_testing_safari_1">
+      <Group
+         location = "group:automation_testing_safari_1UITests"
+         name = "automation_testing_safari_1UITests">
+         <FileRef
+            location = "group:automation_testing_safari_1UITestsLaunchTests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:automation_testing_safari_1UITests.swift">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:automation_testing_safari_1Tests"
+         name = "automation_testing_safari_1Tests">
+         <FileRef
+            location = "group:automation_testing_safari_1Tests.swift">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:automation_testing_safari_1"
+         name = "automation_testing_safari_1">
+         <FileRef
+            location = "group:Item.swift">
+         </FileRef>
+         <FileRef
+            location = "group:Assets.xcassets">
+         </FileRef>
+         <FileRef
+            location = "group:automation_testing_safari_1App.swift">
+         </FileRef>
+         <FileRef
+            location = "group:ContentView.swift">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:automation_testing_safari_1.xctestplan">
+      </FileRef>
+      <FileRef
+         location = "group:TestResults1.xcresult">
+      </FileRef>
+      <FileRef
+         location = "group:Jenkinsfile">
+      </FileRef>
+      <FileRef
+         location = "group:TestResults.xcresult">
+      </FileRef>
+      <FileRef
+         location = "group:automation_testing_safari_1.xcodeproj">
+      </FileRef>
+   </Group>
+</Workspace>
